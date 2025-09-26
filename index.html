@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROMAP Tumaco | Promotora Ambiental del Pacífico</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-green fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <img src="assets/img/logo5.png" alt="PROMAP" width="60" class="me-2">
+      
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link" href="#about">Quiénes Somos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#how">¿Cómo funciona?</a></li>
+        <li class="nav-item"><a class="nav-link" href="#benefits">Beneficios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#impact">Impacto</a></li>
+        <li class="nav-item"><button class="btn btn-light ms-3" data-bs-toggle="modal" data-bs-target="#authModal">Ingresar</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero text-white text-center d-flex align-items-center">
+  <div class="overlay"></div>
+  <div class="container position-relative">
+    <h1 class="fw-bold">Recicla, Gana y Transforma</h1>
+    <p class="lead mb-4">Inclusión y promoción ambiental para el Pacífico</p>
+    <button class="btn btn-lg btn-light me-2" data-bs-toggle="modal" data-bs-target="#authModal">Regístrate</button>
+    <a href="#about" class="btn btn-lg btn-outline-light">Conoce más</a>
+  </div>
+</header>
+
+<!-- Quiénes somos -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="assets/img/quienes.jpeg" class="img-fluid rounded shadow" alt="Quiénes somos">
+      </div>
+      <div class="col-md-6">
+        <h2 class="text-green">Quiénes Somos</h2>
+        <p><strong>La Promotora Ambiental del Pacífico</strong> (PROMAP) es una organización comprometida con la inclusión social y la preservación del medio ambiente. Su misión principal es generar conciencia en las comunidades sobre la importancia de la sostenibilidad, la economía circular y el manejo responsable de los recursos naturales. A través de programas educativos, campañas de sensibilización y proyectos de reciclaje, PROMAP promueve prácticas que fomentan la reducción, reutilización y reciclaje de residuos, buscando un impacto positivo tanto en el entorno natural como en la calidad de vida de las personas. Además, trabaja en alianza con instituciones públicas, privadas y comunitarias para impulsar iniciativas innovadoras que integren la tecnología y la participación ciudadana, contribuyendo a un futuro más limpio, equitativo y consciente. Esta labor constante refuerza su compromiso con la protección de los ecosistemas, la conservación de la biodiversidad y la construcción de un desarrollo sostenible que beneficie a las generaciones presentes y futuras.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cómo funciona -->
+<section id="how" class="bg-light py-5">
+  <div class="container text-center">
+    <h2 class="mb-4 text-green">¿Cómo funciona?</h2>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <img src="assets/img/step1.jpeg" class="rounded mb-3 img-fluid" alt="Deposita">
+        <h5>1. Deposita</h5>
+        <p>Lleva tus materiales reciclables a nuestros puntos autorizados.</p>
+      </div>
+      <div class="col-md-3">
+        <img src="assets/img/step2.jpeg" class="rounded mb-3 img-fluid" alt="Tokens">
+        <h5>2. Recibe tokens</h5>
+        <p>Obtén tokens digitales equivalentes al material reciclado.</p>
+      </div>
+      <div class="col-md-3">
+        <img src="assets/img/step3.jpeg" class="rounded mb-3 img-fluid" alt="Acumula">
+        <h5>3. Acumula</h5>
+        <p>Guarda tus tokens en tu cuenta digital.</p>
+      </div>
+      <div class="col-md-3">
+        <img src="assets/img/step4.jpeg" class="rounded mb-3 img-fluid" alt="Canjea">
+        <h5>4. Canjea</h5>
+        <p>Usa tus tokens para beneficios y sorteos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contadores de impacto -->
+<section id="stats" class="py-5 bg-green text-white text-center">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h3 class="fw-bold counter" data-target="1500">0</h3>
+        <p>Familias beneficiadas</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="fw-bold counter" data-target="25000">0</h3>
+        <p>Kilos de material reciclado</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="fw-bold counter" data-target="500">0</h3>
+        <p>Árboles salvados (impacto ambiental)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Beneficios -->
+<section id="benefits" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4 text-green">Beneficios</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/img/beneficio1.jpeg" class="card-img-top" alt="Transporte">
+          <div class="card-body">
+            <h5 class="card-title">Transporte</h5>
+            <p class="card-text">Canjea tokens por tiquetes de bus o transporte público local.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/img/beneficio2.jpeg" class="card-img-top" alt="Descuentos">
+          <div class="card-body">
+            <h5 class="card-title">Descuentos</h5>
+            <p class="card-text">Accede a promociones en comercios aliados.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/img/beneficio3.jpeg" class="card-img-top" alt="Sorteos">
+          <div class="card-body">
+            <h5 class="card-title">Sorteos</h5>
+            <p class="card-text">Participa en sorteos exclusivos con tus tokens.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  <small>&copy; 2025 PROMAP Tumaco | Inclusión y promoción ambiental.</small>
+</footer>
+
+<!-- Modal Login/Registro -->
+<div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Iniciar Sesión</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <!-- Login -->
+        <form id="loginForm">
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label">Correo</label>
+            <input type="email" class="form-control" id="loginEmail" required>
+          </div>
+          <div class="mb-3">
+            <label for="loginPassword" class="form-label">Contraseña</label>
+            <input type="password" class="form-control" id="loginPassword" required>
+          </div>
+          <button type="submit" class="btn btn-green w-100">Ingresar</button>
+        </form>
+        <hr>
+        <!-- Registro -->
+        <form id="registerForm" class="d-none">
+          <div class="mb-3">
+            <label for="regName" class="form-label">Nombre completo</label>
+            <input type="text" class="form-control" id="regName" required>
+          </div>
+          <div class="mb-3">
+            <label for="regEmail" class="form-label">Correo</label>
+            <input type="email" class="form-control" id="regEmail" required>
+          </div>
+          <div class="mb-3">
+            <label for="regPassword" class="form-label">Contraseña</label>
+            <input type="password" class="form-control" id="regPassword" required>
+          </div>
+          <button type="submit" class="btn btn-green w-100">Registrarme</button>
+        </form>
+        <p class="text-center mt-3"><a href="#" id="toggleAuth">¿No tienes cuenta? Regístrate</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Toggle entre login y registro
+document.getElementById('toggleAuth').addEventListener('click', (e) => {
+  e.preventDefault();
+  document.getElementById('loginForm').classList.toggle('d-none');
+  document.getElementById('registerForm').classList.toggle('d-none');
+  const title = document.querySelector('#authModal .modal-title');
+  title.textContent = title.textContent === 'Iniciar Sesión' ? 'Registrarse' : 'Iniciar Sesión';
+});
+
+// Contadores animados
+const counters = document.querySelectorAll('.counter');
+const speed = 200; 
+counters.forEach(counter => {
+  const updateCount = () => {
+    const target = +counter.getAttribute('data-target');
+    const count = +counter.innerText;
+    const increment = Math.ceil(target / speed);
+    if(count < target) {
+      counter.innerText = count + increment;
+      setTimeout(updateCount, 30);
+    } else {
+      counter.innerText = target.toLocaleString();
+    }
+  };
+  updateCount();
+});
+</script>
+</body>
+</html>
